@@ -52,23 +52,21 @@ The system aims to promote health awareness, responsible decision-making, and ha
 
 ## 📐 UML Diagrams & Software Design
 
-The project includes UML diagrams and software design documentation to illustrate the system's structure, functionality, and interactions.
+The project includes UML diagrams and software design documentation illustrating the system's structure, workflows, and component interactions:
 
-### Class Diagram
-![Class Diagram](./diagrams/class-diagram.png)
+- **Class Diagrams:** System classes, attributes, methods, and relationships.
+- **Sequence Diagrams:** Step-by-step interactions and communication between system components.
+- **Use Case Diagrams:** Actors and their interactions with system functionalities.
+- **Software Project Documentation:** Requirements analysis, system design, and specifications.
 
-### Sequence Diagrams
-![Sequence Diagram 1](./diagrams/sequence-diagram-1.png)
-![Sequence Diagram 2](./diagrams/sequence-diagram-2.png)
+### View Uploaded Diagrams (`Class&sequance/`)
 
-### Use Case Diagram
-![Use Case Diagram](./diagrams/use-case-diagram.png)
+- 📄 [UML Diagram 1 — `Blank diagram (3).pdf`](./Class%26sequance/Blank%20diagram%20(3).pdf)
+- 📄 [UML Diagram 2 — `Blank diagram (4).pdf`](./Class%26sequance/Blank%20diagram%20(4).pdf)
+- 📄 [UML Diagram 3 — `Blank diagram (5).pdf`](./Class%26sequance/Blank%20diagram%20(5).pdf)
+- 📄 [UML Diagram 4 — `Blank diagram - Page 2.pdf`](./Class%26sequance/Blank%20diagram%20-%20Page%202.pdf)
 
-### Uploaded PDF Diagrams (`Class&sequance/`)
-- [Diagram 1 (`Blank diagram (3).pdf`)](./Class%26sequance/Blank%20diagram%20(3).pdf)
-- [Diagram 2 (`Blank diagram (4).pdf`)](./Class%26sequance/Blank%20diagram%20(4).pdf)
-- [Diagram 3 (`Blank diagram (5).pdf`)](./Class%26sequance/Blank%20diagram%20(5).pdf)
-- [Diagram 4 (`Blank diagram - Page 2.pdf`)](./Class%26sequance/Blank%20diagram%20-%20Page%202.pdf)
+> **Tip:** To display diagrams directly as inline images on GitHub, export the PDF pages as `.png` files inside a `diagrams/` folder and embed them using `![Diagram Name](./diagrams/filename.png)`.
 
 ## 📁 Project Structure
 
@@ -78,13 +76,10 @@ Steroid-Information-Health-Risk-Management-System/
 ├── README.md
 │
 ├── Class&sequance/
-│   └── *.pdf (UML Class & Sequence Diagrams)
-│
-├── diagrams/
-│   ├── class-diagram.png
-│   ├── sequence-diagram-1.png
-│   ├── sequence-diagram-2.png
-│   └── use-case-diagram.png
+│   ├── Blank diagram (3).pdf
+│   ├── Blank diagram (4).pdf
+│   ├── Blank diagram (5).pdf
+│   └── Blank diagram - Page 2.pdf
 │
 ├── software project1
 │
