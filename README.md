@@ -59,14 +59,22 @@ The project includes UML diagrams and software design documentation illustrating
 - **Use Case Diagrams:** Actors and their interactions with system functionalities.
 - **Software Project Documentation:** Requirements analysis, system design, and specifications.
 
-### View Uploaded Diagrams (`Class&sequance/`)
+### Diagrams Showcase (`Class&sequance/`)
 
-- 📄 [UML Diagram 1 — `Blank diagram (3).pdf`](./Class%26sequance/Blank%20diagram%20(3).pdf)
-- 📄 [UML Diagram 2 — `Blank diagram (4).pdf`](./Class%26sequance/Blank%20diagram%20(4).pdf)
-- 📄 [UML Diagram 3 — `Blank diagram (5).pdf`](./Class%26sequance/Blank%20diagram%20(5).pdf)
-- 📄 [UML Diagram 4 — `Blank diagram - Page 2.pdf`](./Class%26sequance/Blank%20diagram%20-%20Page%202.pdf)
+| Diagram | File | Preview & Inspection |
+| :--- | :--- | :--- |
+| **UML Diagram 1** | `Blank diagram (3).pdf` | [Open PDF View](./Class%26sequance/Blank%20diagram%20(3).pdf) |
+| **UML Diagram 2** | `Blank diagram (4).pdf` | [Open PDF View](./Class%26sequance/Blank%20diagram%20(4).pdf) |
+| **UML Diagram 3** | `Blank diagram (5).pdf` | [Open PDF View](./Class%26sequance/Blank%20diagram%20(5).pdf) |
+| **UML Diagram 4** | `Blank diagram - Page 2.pdf` | [Open PDF View](./Class%26sequance/Blank%20diagram%20-%20Page%202.pdf) |
 
-> **Tip:** To display diagrams directly as inline images on GitHub, export the PDF pages as `.png` files inside a `diagrams/` folder and embed them using `![Diagram Name](./diagrams/filename.png)`.
+<details>
+<summary><strong>Expand Diagram Details & Notes</strong></summary>
+
+- **Class Diagram (`Blank diagram (3).pdf` / `Blank diagram (4).pdf`):** Models core entities, attributes, methods, and system relationships.
+- **Sequence & Flow Diagrams (`Blank diagram (5).pdf` / `Blank diagram - Page 2.pdf`):** Illustrates interaction flow across users, system modules, and data/health workflows.
+
+</details>
 
 ## 📁 Project Structure
 
