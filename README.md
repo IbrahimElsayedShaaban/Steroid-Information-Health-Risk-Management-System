@@ -1,4 +1,4 @@
-# 💊 Steroids – Steroid Information & Health Risk Management System
+# 💊 Steroid Information & Health Risk Management System
 
 ## 📌 Project Overview
 
