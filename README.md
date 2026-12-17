@@ -54,49 +54,38 @@ The system aims to promote health awareness, responsible decision-making, and ha
 
 The project includes UML diagrams and software design documentation to illustrate the system's structure, functionality, and interactions.
 
-The documentation includes:
+### Class Diagram
+![Class Diagram](./diagrams/class-diagram.png)
 
-- **Class Diagrams:** Representing system classes, attributes, methods, and relationships.
-- **Sequence Diagrams:** Illustrating interactions and communication between system components.
-- **Use Case Diagrams:** Representing actors and their interactions with system functionalities.
-- **Software Project Documentation:** Describing the project analysis, requirements, and design.
+### Sequence Diagrams
+![Sequence Diagram 1](./diagrams/sequence-diagram-1.png)
+![Sequence Diagram 2](./diagrams/sequence-diagram-2.png)
+
+### Use Case Diagram
+![Use Case Diagram](./diagrams/use-case-diagram.png)
+
+### Uploaded PDF Diagrams (`Class&sequance/`)
+- [Diagram 1 (`Blank diagram (3).pdf`)](./Class%26sequance/Blank%20diagram%20(3).pdf)
+- [Diagram 2 (`Blank diagram (4).pdf`)](./Class%26sequance/Blank%20diagram%20(4).pdf)
+- [Diagram 3 (`Blank diagram (5).pdf`)](./Class%26sequance/Blank%20diagram%20(5).pdf)
+- [Diagram 4 (`Blank diagram - Page 2.pdf`)](./Class%26sequance/Blank%20diagram%20-%20Page%202.pdf)
 
 ## 📁 Project Structure
 
 ```text
-Steroids/
+Steroid-Information-Health-Risk-Management-System/
 │
 ├── README.md
 │
-├── Class&sequence/
-│   ├── Class Diagrams
-│   └── Sequence Diagrams
+├── Class&sequance/
+│   └── *.pdf (UML Class & Sequence Diagrams)
 │
-├── Software-Project-Documentation
+├── diagrams/
+│   ├── class-diagram.png
+│   ├── sequence-diagram-1.png
+│   ├── sequence-diagram-2.png
+│   └── use-case-diagram.png
 │
-└── Use Cases/
-```
-
-## 🛠️ Software Engineering Concepts
-
-- Software Requirements Analysis
-- Functional Requirements
-- Use Case Modeling
-- UML Modeling
-- Object-Oriented Design
-- System Design and Documentation
-- System Interaction Modeling
-
-## 🔒 Health & Safety Disclaimer
-
-This project is developed for educational and informational purposes only. It does not provide medical diagnoses, prescribe steroid use, or replace professional medical advice.
-
-## 🎓 Academic Information
-
-- **Project:** Steroids – Steroid Information & Health Risk Management System
-- **Course:** Software Engineering
-- **Project Type:** Academic Software Engineering Project
-
----
-
-**Promoting health awareness through information, technology, and responsible decision-making.**
+├── software project1
+│
+└── stroids
